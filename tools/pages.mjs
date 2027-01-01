@@ -32,7 +32,7 @@ function page(l) {
 <meta name="description" content="${t("desc")}" />
 <meta name="theme-color" content="#17110E" />
 <meta property="og:title" content="${t("title")}" />
-<meta property="og:image" content="${art}share.jpg" />
+<meta property="og:image" content="https://workwithpratul-collab.github.io/ankur-hair/art/share.jpg" />
 <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2317110E'/%3E%3Cpath d='M5 21C9 12 23 12 27 21' fill='none' stroke='%23A896FF' stroke-width='4' stroke-linecap='round'/%3E%3C/svg%3E" />
 <script>try{if(!sessionStorage.ankur&&!location.hash&&!matchMedia("(prefers-reduced-motion: reduce)").matches)document.documentElement.classList.add("first");sessionStorage.ankur=1}catch{}document.documentElement.classList.add("js")</script>
 <link rel="stylesheet" href="/src/style.css" />
